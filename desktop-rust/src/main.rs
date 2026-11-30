@@ -487,7 +487,7 @@ fn main() {
 
     let event_loop = EventLoop::new();
     let window = WindowBuilder::new()
-        .with_title("Junior Mission Orión v30.1 — Los Choyeros Galácticos")
+        .with_title("Junior Mission Orión v30.1.1 — Los Choyeros Galácticos")
         .with_inner_size(LogicalSize::new(1280.0, 800.0))
         .with_min_inner_size(LogicalSize::new(860.0, 520.0))
         .build(&event_loop)

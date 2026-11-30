@@ -15,7 +15,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXE_PATH = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/Junior_Mission_Orion_v30.1_Secure.exe")
+EXE_PATH = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/Junior_Mission_Orion_v30.1.1_Secure.exe")
 
 CSP_POLICY = (
     "default-src 'self'; script-src 'self' 'unsafe-inline' blob: https://unpkg.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; "
@@ -185,7 +185,7 @@ def check_web_dynamic() -> None:
         logs = wd_call(wd_base, "POST", f"/session/{sid}/se/log", {"type": "browser"})["value"]
         csp_errors = [l for l in logs if "Content Security Policy" in l.get("message", "")]
         assert res["scriptCount"] == 0, f"Scripts restantes en DOM: {res['scriptCount']}"
-        assert res["secVersion"] == "30.1.0" and res["secActive"] is True, f"JSM.Security invalido: {res}"
+        assert res["secVersion"] == "30.1.1" and res["secActive"] is True, f"JSM.Security invalido: {res}"
         assert res["cmPrevented"] is True, "contextmenu no bloqueado"
         assert res["f12Prevented"] is True, "F12 no bloqueado"
         assert res["devPrevented"] is True, "Ctrl+Shift+I no bloqueado"

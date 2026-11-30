@@ -1,8 +1,8 @@
 [package]
 name = "junior-mission-orion"
-version = "30.1.0"
+version = "30.1.1"
 edition = "2021"
-description = "Junior Mission Orion v30.1 Secure - Native Desktop Wrapper (WebView2 + Encrypted Vault)"
+description = "Junior Mission Orion v30.1.1 Secure - Native Desktop Wrapper (WebView2 + Encrypted Vault)"
 
 [dependencies]
 tao = "0.37.2"

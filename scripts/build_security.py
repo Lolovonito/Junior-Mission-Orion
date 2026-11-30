@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Empaquetador de seguridad y proteccion anti-ingenieria inversa para Junior Mission Orion (v30.1.0)."""
+"""Empaquetador de seguridad y proteccion anti-ingenieria inversa para Junior Mission Orion (v30.1.1)."""
 import base64
 import hashlib
 import json
@@ -864,7 +864,7 @@ def build_bootstrapper_and_shield(scripts_min: list) -> str:
     try {
       Object.defineProperty(_w.JSM, 'Security', {
         value: Object.freeze({
-          version: '30.1.0',
+          version: '30.1.1',
           active: true,
           verifySaveKey: (k) => {
             if (!_isSaveKey(k)) return true;

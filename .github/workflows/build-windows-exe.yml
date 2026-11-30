@@ -1,0 +1,50 @@
+name: Compilar Junior Mission Orion Windows (.exe)
+
+on:
+  workflow_dispatch:
+    inputs:
+      exe_name:
+        description: "Nombre del ejecutable de salida"
+        required: false
+        default: "Junior_Mission_Orion_v30.1.1_Secure.exe"
+        type: string
+
+jobs:
+  build-windows-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Descargar código fuente
+        uses: actions/checkout@v4
+
+      - name: Configurar Rust (stable MSVC)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Cache de dependencias Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop-rust
+
+      - name: Compilar .exe seguro con bóveda ChaCha20 + MAC 256-bit
+        working-directory: desktop-rust
+        run: cargo build --release --target x86_64-pc-windows-msvc
+
+      - name: Preparar artefacto y verificar binario PE
+        shell: pwsh
+        run: |
+          $exeName = "${{ inputs.exe_name }}"
+          if ([string]::IsNullOrWhiteSpace($exeName)) {
+            $exeName = "Junior_Mission_Orion_v30.1.1_Secure.exe"
+          }
+          New-Item -ItemType Directory -Force -Path release-artifacts | Out-Null
+          $dst = "release-artifacts/$exeName"
+          Copy-Item "desktop-rust/target/x86_64-pc-windows-msvc/release/junior-mission-orion.exe" $dst
+          python -c "import importlib.util, pathlib, sys; spec = importlib.util.spec_from_file_location('vs', 'scripts/verify_security.py'); m = importlib.util.module_from_spec(spec); sys.argv = ['vs', r'$dst']; spec.loader.exec_module(m); m.check_exe_binary()"
+
+      - name: Subir artefacto .exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: junior-mission-orion-exe
+          path: release-artifacts/*.exe
+          retention-days: 14

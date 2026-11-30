@@ -1,6 +1,6 @@
 # 🚀 Junior Mission Orión — Los Choyeros Galácticos
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-v30.1%20Seguridad%20%2B%20Explorador%20NASA%2FCSA-b84dff?style=for-the-badge)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-v30.1.1%20Seguridad%20%2B%20Explorador%20NASA%2FCSA-b84dff?style=for-the-badge)
 ![NASA Space Apps](https://img.shields.io/badge/NASA%20Space%20Apps-Junior%20Astronaut%20Mission%20Trainer-ffb547?style=for-the-badge)
 ![Three.js](https://img.shields.io/badge/Motor%203D-Three.js%20r128%20WebGL-46e3c6?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/Despliegue-B%C3%B3veda%20Cifrada%20%2B%20Rust%20.exe-6fb6ff?style=for-the-badge)
@@ -52,11 +52,11 @@ Permite a niñas, niños (7–12 años), jóvenes y docentes personalizar a su a
 ## 🎬 Tráiler del Proyecto (30 s)
 
 * **Archivo en el repositorio:** [`video/trailer_junior_mission_orion_30s.mp4`](./video/trailer_junior_mission_orion_30s.mp4) (`5.81 MiB`)
-* **Descarga directa (Release `v30.1.0`):** [Descargar `trailer_junior_mission_orion_30s.mp4`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.0/trailer_junior_mission_orion_30s.mp4)
+* **Descarga directa (Release `v30.1.1`):** [Descargar `trailer_junior_mission_orion_30s.mp4`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.1/trailer_junior_mission_orion_30s.mp4)
 
-https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.0/trailer_junior_mission_orion_30s.mp4
+https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.1/trailer_junior_mission_orion_30s.mp4
 
-> **Descargas `v30.1.0`:** [Jugar en línea](https://orionbeta-165b9.web.app/) · [Android `.apk`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.0/JMO.apk) · [Windows PC `.exe`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.0/Junior_Mission_Orion_v30.1_Secure.exe) · [Landing ES](https://junior-mission-orion.web.app/) · [Landing EN](https://junior-mision-orion.web.app/)
+> **Descargas `v30.1.1`:** [Jugar en línea](https://orionbeta-165b9.web.app/) · [Android `.apk`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.1/JMO.apk) · [Windows PC `.exe`](https://github.com/Lolovonito/Junior-Mission-Orion/releases/download/v30.1.1/Junior_Mission_Orion_v30.1.1_Secure.exe) · [Landing ES](https://junior-mission-orion.web.app/) · [Landing EN](https://junior-mision-orion.web.app/)
 
 ---
 
