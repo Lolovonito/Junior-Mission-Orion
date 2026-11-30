@@ -28,6 +28,8 @@ jobs:
 
       - name: Compilar .exe seguro con bóveda ChaCha20 + MAC 256-bit
         working-directory: desktop-rust
+        env:
+          RUSTFLAGS: "-C target-feature=+crt-static --remap-path-prefix=${{ github.workspace }}=/app --remap-path-prefix=C:/Users/runneradmin/.cargo=/cargo -C link-arg=/DYNAMICBASE -C link-arg=/HIGHENTROPYVA -C link-arg=/NXCOMPAT -C link-arg=/DEBUG:NONE -C link-arg=/NOCOFFGRPINFO -C link-arg=/EMITTOOLVERSIONINFO:NO"
         run: cargo build --release --target x86_64-pc-windows-msvc
 
       - name: Preparar artefacto y verificar binario PE
